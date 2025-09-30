@@ -12,5 +12,6 @@ This project demonstrates setting up a data pipeline from local PostgreSQL to Sn
 6. Validate in Snowflake using snowflake_validation.sql.
 
 ## Hevo Pipeline Info
-- Account Team Name: <Your Hevo Account Team>
+- Account Team Name: gmail.com_162
+
 - Pipeline ID: <Pipeline ID>
