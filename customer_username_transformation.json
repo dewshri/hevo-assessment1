@@ -1,0 +1,7 @@
+{
+  "description": "Extract username from email",
+  "operation": "split",
+  "field": "email",
+  "delimiter": "@",
+  "target_field": "username"
+}

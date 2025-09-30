@@ -1,0 +1,9 @@
+{
+  "description": "Transform orders.status to order_events.event_type",
+  "mappings": {
+    "placed": "order_placed",
+    "shipped": "order_shipped",
+    "delivered": "order_delivered",
+    "cancelled": "order_cancelled"
+  }
+}
